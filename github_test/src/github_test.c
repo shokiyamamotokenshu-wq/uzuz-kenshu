@@ -31,7 +31,7 @@ extern void __main()
 #endif 
 
 int main(void) {
-
+	int a = 0;
     while(1) {
 
 	// TODO: add application code here
