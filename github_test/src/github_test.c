@@ -33,6 +33,7 @@ extern void __main()
 int main(void) {
 	int a = 0;
 	int b = 1;
+	int x = 6;
     while(1) {
 
 	// TODO: add application code here
